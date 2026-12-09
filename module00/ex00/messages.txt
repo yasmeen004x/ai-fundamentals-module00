@@ -1,0 +1,22 @@
+MESSAGE 1
+- Tool used: Claude
+- Original prompt: write me an email for my boss
+- Result: It didn't write an email. It asked what the email was about and offered options like time off, raise, or status report, because my message had no context.
+- Improved prompt: I'm a project manager at Lumio, a lamp company. Lumio is moving its headquarters to the planet Magrathea and I've decided to follow. Write a short, polite email to my manager Marek asking how the move will work: exact date and time, what I need to prepare, and what the company covers. Format: subject line + 3 short paragraphs.
+- Result: It wrote a complete, polite email to Marek asking about the departure date and time, what I need to prepare, and what the company covers (travel, relocation, housing).
+- What made the difference: I gave context (who I am, my situation), a clear goal, and a format, so the AI didn't have to guess.
+
+MESSAGE 2
+- Tool used: Claude
+- Original prompt: dinner idea
+- Result: It gave one generic recipe (lemon garlic chicken with roasted potatoes) plus a list of other random ideas (shakshuka, shawarma bowls, pasta, mujaddara). It didn't know my household, my time, or my tastes, and asked me for more details.
+- Improved prompt: I live with my partner and 2 children (ages 9 and 6), so 4 people at the table. We're in the middle of preparing a big move, with boxes everywhere. Suggest one dinner that takes 30 minutes max, uses simple ingredients, and is kid-friendly. Format: dish name, ingredients list, and short steps.
+- Result: It gave one complete recipe: One-Pot Cheesy Chicken & Veggie Pasta for 4 people, about 25 minutes, with an ingredients list, 4 short steps, and a tip to use one pot because the dishes are packed.
+- What made the difference: I gave my household size, the kids' ages, the time limit, and the moving situation, so the AI gave one tailored recipe in the format I asked for instead of generic ideas.
+
+MESSAGE 3
+- Tool used: Claude
+- Original prompt: explain pensions
+- Result: It gave a long, general explanation for adults: types of pensions (defined benefit, defined contribution, state pensions), plus concepts like vesting, tax, inflation and longevity risk. It was too complex for a child and not related to my situation.
+- Improved prompt: My 9-year-old asked me why their grandmother doesn't work any more. Explain what a pension is in simple words a 9-year-old can understand, with a short everyday example. Max 5 sentences, friendly tone.
+
